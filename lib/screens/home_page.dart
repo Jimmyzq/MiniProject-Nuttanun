@@ -8,7 +8,7 @@ import 'comment_page.dart';
 import 'profile_page.dart';
 import 'user_list_page.dart';
 import 'package:video_player/video_player.dart';
-import 'package:chewie/chewie.dart';
+import 'package:chewie/chewie.dart'; //หก
 import 'AllGroupsFeedPage.dart';
 class _VideoPlayerWidget extends StatefulWidget {
   final String videoUrl;
